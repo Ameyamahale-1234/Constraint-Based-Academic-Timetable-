@@ -1,0 +1,95 @@
+/* Styles from the E1/E2 frontend (developer app), scoped under .dev so they do not affect the rest of ClassSync. */
+.dev h2{margin:0 0 16px}
+.dev .form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;padding:16px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08);margin-bottom:12px}
+.dev label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:#4a5b6c}
+.dev input,.dev select{padding:8px 10px;border:1px solid #c5d0dc;border-radius:6px;font-size:14px;min-width:150px}
+.dev button{padding:9px 16px;border:0;border-radius:6px;background:#2a78c8;color:#fff;cursor:pointer;font-size:14px}
+.dev button.ghost{background:#e6edf5;color:#1c3a5e}
+.dev button.danger{background:#e8453c}
+.dev .error{color:#c0392b;margin:6px 0}
+.dev table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.dev th,.dev td{padding:10px 12px;text-align:left;border-bottom:1px solid #edf1f6;font-size:14px}
+.dev th{background:#eaf1f9;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#4a5b6c}
+.dev .empty{text-align:center;color:#8896a5;padding:24px}
+.dev .actions{display:flex;gap:6px;justify-content:flex-end}
+.dev .actions button{padding:5px 10px;font-size:12px}
+.dev .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.dev .stat{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:#fff;color:#4a5b6c;padding:16px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08);font-size:13px}
+.dev .stat span{font-size:28px;font-weight:700;color:#1c3a5e}
+.dev .panel{background:#fff;padding:18px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.dev .panel h3{margin:0 0 8px}
+.dev .muted{color:#8896a5;font-size:13px}
+.dev .toolbar{margin-bottom:12px}
+.dev .grid-wrap{overflow-x:auto;margin-bottom:10px}
+.dev .tt{min-width:700px}
+.dev .tt td{height:46px;border:1px solid #edf1f6;min-width:70px}
+.dev .tt th{text-align:center}
+.dev .tt td.pick{cursor:pointer}
+.dev .tt td.pick.on{background:#bfe6c8}
+.dev .note{margin:14px 0;max-width:500px}
+.dev textarea{padding:8px 10px;border:1px solid #c5d0dc;border-radius:6px;font:inherit}
+.dev .ok{color:#2e8b4a;font-size:13px}
+.dev button:disabled{opacity:.5;cursor:not-allowed}
+.dev code{background:#eef2f7;padding:1px 5px;border-radius:4px}
+.dev .tt-sheet{min-width:900px;background:#fff;padding:10px 12px;font-family:Cambria,Georgia,'Times New Roman',serif;font-size:12.5px;color:#111}
+.dev .tt-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:2px}
+.dev .tt2{width:100%;border-collapse:collapse;table-layout:fixed;box-shadow:none;border-radius:0;margin-top:6px;border:1.5px solid #222}
+.dev .tt2 th,.dev .tt2 td{border:1px solid #222;padding:4px 5px;text-align:center;font-size:12.5px;vertical-align:middle;height:44px;background:#fff}
+.dev .tt2 thead th{background:#d9dedb;font-size:12.5px;text-transform:none;letter-spacing:0;color:#111;height:40px}
+.dev .tt2 th.day{background:#fff;font-weight:700;width:90px;text-transform:uppercase}
+.dev .tt2 td.room{width:120px;font-weight:700;font-size:12px}
+.dev .tt2 td.lunch{width:46px;background:#d9dedb;padding:0}
+.dev .tt2 td.lunch span{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:700;letter-spacing:.05em}
+.dev .tt2 th.lunch-h{width:46px;font-size:11.5px}
+.dev .tt2 td div{line-height:1.3}
+.dev .tt2 td.pick{cursor:pointer;font-size:11px;color:#1d6b3a;user-select:none}
+.dev .tt2 td.pick:hover{background:#eef6f0}
+.dev .tt2 td.pick.on{background:#bfe6c8;font-weight:700}
+.dev .steps{list-style:none;display:flex;gap:10px;flex-wrap:wrap;padding:0;margin:0 0 14px}
+.dev .steps li{display:flex;align-items:center;gap:8px;background:#f0f4f8;color:#6b7c8d;padding:8px 12px;border-radius:20px;font-size:13px}
+.dev .steps li span{width:22px;height:22px;border-radius:50%;background:#cfd8e3;color:#fff;display:grid;place-items:center;font-size:12px}
+.dev .steps li.done{background:#e3f4e8;color:#1d6b3a}
+.dev .steps li.done span{background:#2e9b4a}
+.dev .steps li.now{background:#e5effa;color:#1c3a5e;font-weight:600}
+.dev .steps li.now span{background:#2a78c8}
+.dev .badge{padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.dev .badge.ok{background:#e3f4e8;color:#1d6b3a}
+.dev .badge.bad{background:#fdeaea;color:#b03a2e}
+.dev .tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.dev .tabs button{background:#e6edf5;color:#1c3a5e}
+.dev .tabs button.on{background:#1c3a5e;color:#fff}
+.dev .pipe{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.dev .pipe li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:8px;background:#f0f4f8;border-left:5px solid #cfd8e3}
+.dev .pipe li.done{background:#e8f6ec;border-color:#2e9b4a}
+.dev .pipe li.now{background:#e5effa;border-color:#2a78c8}
+.dev .log{background:#101a26;color:#cde;padding:12px;border-radius:8px;font-size:12px;white-space:pre-wrap;margin-top:14px}
+.dev .json{width:100%;font-family:Consolas,monospace;font-size:12px;padding:10px;border:1px solid #c5d0dc;border-radius:6px;margin-bottom:10px}
+.dev{color:#1c2b3a;font-family:inherit}
+.dev h2{margin:0 0 16px}
+.dev .entity-bar{display:flex;align-items:center;gap:12px;margin:10px 0}
+.dev .entity-bar input{min-width:260px}
+.dev .entity-bar .danger{margin-left:auto}
+.dev td.missing{color:#b03a2e;font-weight:600}
+.dev .panel h3{margin:0 0 8px}
+
+/* ---------- Problems report ---------- */
+.dev .tab-count{display:inline-block;margin-left:6px;background:#dc2626;color:#fff;border-radius:999px;font-size:11px;font-weight:700;padding:1px 7px}
+.dev .cr-alert{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0;padding:14px 16px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;border-left:5px solid #dc2626;color:#7f1d1d}
+.dev .cr{display:flex;flex-direction:column;gap:14px}
+.dev .cr-hero{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.dev .cr-hero h3{margin:0 0 4px;font-size:20px}
+.dev .cr-hero p{margin:0;font-size:14px}
+.dev .cr-hero>div{flex:1}
+.dev .cr-hero.bad{background:#fef2f2;border:1px solid #fecaca;border-left:6px solid #dc2626;color:#7f1d1d}
+.dev .cr-hero.good{background:#f0fdf4;border:1px solid #bbf7d0;border-left:6px solid #16a34a;color:#14532d}
+.dev .cr-hero.idle{background:#fff;border-left:6px solid #94a3b8;color:#334155}
+.dev .cr-summary{display:flex;flex-wrap:wrap;gap:8px}
+.dev .cr-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #fecaca;color:#991b1b;text-decoration:none;font-size:13px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.dev .cr-chip b{background:#dc2626;color:#fff;border-radius:999px;padding:0 7px;font-size:12px}
+.dev .cr-group{background:#fff;border-radius:12px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.dev .cr-group-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;color:#1c3a5e}
+.dev .cr-group-head h4{margin:0;font-size:16px;flex:1}
+.dev .cr-fix{margin:0 0 10px;padding:8px 12px;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;font-size:13px;color:#78350f}
+.dev .cr-group ol{margin:0;padding-left:22px;line-height:1.6;font-size:14px;color:#334155}
+.dev .cr-group ol li{padding:4px 0;border-bottom:1px dashed #eef2f7}
+.dev .cr-group ol li:last-child{border-bottom:0}
