@@ -1,0 +1,15 @@
+{
+  "name": "classsync-engines",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ClassSync engines: E1 academic data, E2 constraint & validation, E3 scheduling, E4 timetable review",
+  "scripts": {
+    "test": "node E2-constraint-validation/tests/runAllTests.js && node E3-scheduling/tests/runAllTests.js && node smoke-test.js",
+    "test:e2": "node E2-constraint-validation/tests/runAllTests.js",
+    "test:e3": "node E3-scheduling/tests/runAllTests.js",
+    "smoke": "node smoke-test.js"
+  },
+  "dependencies": {
+    "xlsx": "0.18.5"
+  }
+}
